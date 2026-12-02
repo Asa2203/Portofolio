@@ -1,0 +1,156 @@
+/* =========================================
+   Custom CSS untuk Portofolio Niko Kane
+   ========================================= */
+
+body {
+    background-color: #F7F3E8;
+    color: #1A1A1A;
+    overflow-x: hidden;
+}
+
+/* --- Animasi Scroll (Fade In Up) --- */
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.appear {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Efek Garis Bawah Coretan (Rough Underline) --- */
+.rough-underline {
+    position: relative;
+    display: inline-block;
+}
+
+.rough-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 4px;
+    background-color: #E14A2B;
+    border-radius: 2px;
+    transform: rotate(-1deg);
+}
+
+/* --- Animasi Teks Melingkar --- */
+.circular-text {
+    animation: spin 15s linear infinite;
+}
+
+@keyframes spin {
+    100% { 
+        transform: rotate(360deg); 
+    }
+}
+
+/* --- Gambar Placeholder Hero --- */
+.img-placeholder {
+    background-color: #ddd;
+    /* URL foto bisa diganti di sini */
+    background-image: url('picture/s.jpg'); 
+    background-size: cover;
+    background-position: center;
+}
+
+/* =========================================
+   Keahlian / Skills Folder-Tab Board
+   ========================================= */
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.skill-tab {
+    background-color: #E5DEC9;
+    color: rgba(26, 26, 26, 0.72);
+    padding-top: 0.65rem;
+    padding-bottom: 0.7rem;
+    transition: background-color 0.2s ease, color 0.2s ease, padding 0.2s ease;
+}
+
+.skill-tab:hover:not(.is-active) {
+    background-color: #DDD4BA;
+    color: #1A1A1A;
+}
+
+.skill-tab.is-active {
+    background-color: #151515;
+    color: #F5B033;
+    padding-top: 0.8rem;
+    padding-bottom: 0.9rem;
+    margin-bottom: -2px;
+    position: relative;
+    z-index: 10;
+}
+
+.skill-tab:focus-visible {
+    outline: 2px solid #E14A2B;
+    outline-offset: 2px;
+}
+
+.skill-bar-fill {
+    width: 0%;
+    transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.skill-card {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.35s ease, transform 0.35s ease, border-color 0.25s ease;
+}
+
+.skill-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fade-in,
+    .skill-bar-fill,
+    .skill-card,
+    .exp-card,
+    .circular-text {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* =========================================
+   Galeri Dokumentasi & Sertifikat BRIN
+   ========================================= */
+.exp-filter-btn {
+    background-color: #F7F3E8;
+    color: #1A1A1A;
+}
+
+.exp-filter-btn:hover:not(.is-active) {
+    border-color: #1A1A1A;
+    background-color: #FFFFFF;
+}
+
+.exp-filter-btn.is-active {
+    background-color: #151515;
+    color: #F5B033;
+    border-color: #1A1A1A;
+}
+
+.exp-card {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease, box-shadow 0.25s ease;
+}
+
+.exp-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}

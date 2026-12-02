@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Profesional | Asa Abdullah Style</title>
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Konfigurasi Tailwind Kustom -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#F7F3E8',
+                        brandRed: '#E14A2B',
+                        brandYellow: '#F5B033',
+                        darkBg: '#151515',
+                        darkText: '#1A1A1A'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Link ke File CSS Eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased">
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b-2 border-darkText/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-tighter uppercase flex items-center gap-1">
+                Asa Abdullah <span class="text-brandRed text-3xl leading-none">*</span>
+            </a>
+            <ul class="hidden md:flex space-x-8 font-semibold text-sm uppercase tracking-wide">
+                <li><a href="#beranda" class="hover:text-brandRed transition-colors">Beranda</a></li>
+                <li><a href="#tentang" class="hover:text-brandRed transition-colors">Tentang Saya</a></li>
+                <li><a href="#pengalaman" class="hover:text-brandRed transition-colors">Pengalaman</a></li>
+                <li><a href="#keahlian" class="hover:text-brandRed transition-colors">Keahlian</a></li>
+                <li><a href="#works" class="hover:text-brandRed transition-colors">Works</a></li>
+                <li><a href="#kontak" class="hover:text-brandRed transition-colors">Kontak</a></li>
+            </ul>
+            <a href="#kontak" class="hidden md:inline-block bg-brandYellow text-darkText font-bold px-6 py-2 rounded-full hover:bg-brandRed hover:text-white transition-all text-sm uppercase">
+                Ayo Bekerja Sama &rarr;
+            </a>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden text-darkText focus:outline-none focus-visible:ring-2 focus-visible:ring-brandRed rounded-md p-1">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-darkText/10 bg-cream px-6 py-4">
+            <ul class="flex flex-col space-y-3 font-semibold text-sm uppercase tracking-wide">
+                <li><a href="#beranda" class="mobile-nav-link block py-1 hover:text-brandRed transition-colors">Beranda</a></li>
+                <li><a href="#tentang" class="mobile-nav-link block py-1 hover:text-brandRed transition-colors">Tentang Saya</a></li>
+                <li><a href="#pengalaman" class="mobile-nav-link block py-1 hover:text-brandRed transition-colors">Pengalaman</a></li>
+                <li><a href="#keahlian" class="mobile-nav-link block py-1 hover:text-brandRed transition-colors">Keahlian</a></li>
+                <li><a href="#works" class="mobile-nav-link block py-1 hover:text-brandRed transition-colors">Works</a></li>
+                <li><a href="#kontak" class="mobile-nav-link block py-1 hover:text-brandRed transition-colors">Kontak</a></li>
+            </ul>
+            <a href="#kontak" class="mobile-nav-link mt-4 inline-block bg-brandYellow text-darkText font-bold px-6 py-2.5 rounded-full hover:bg-brandRed hover:text-white transition-all text-sm uppercase">
+                Ayo Bekerja Sama &rarr;
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (BERANDA) -->
+    <section id="beranda" class="relative max-w-7xl mx-auto px-6 py-20 lg:py-32 flex flex-col lg:flex-row items-center min-h-[90vh]">
+        <!-- Background Element -->
+        <div class="absolute top-20 right-10 w-64 h-80 bg-brandYellow -z-10 transform rotate-6 rounded-sm opacity-80"></div>
+        
+        <div class="w-full lg:w-1/2 z-10 fade-in">
+            <p class="text-brandRed font-bold uppercase tracking-widest mb-2 text-sm">Portofolio</p>
+            <h1 class="text-7xl lg:text-9xl font-black leading-none tracking-tighter mb-6">
+                Asa<br>Abdullah
+            </h1>
+            
+            <p class="text-lg font-medium max-w-lg mb-8 leading-relaxed text-justify">
+                Halo! Saya Asa Abdullah, mahasiswa Program Studi Informatika di UIN Sultan Maulana Hasanuddin Banten. Saya memiliki ketertarikan pada bidang teknologi informasi, 
+                khususnya pengembangan aplikasi, UI/UX Design, serta Artificial Intelligence (AI).
+            </p>
+            <a href="#works" class="inline-flex items-center bg-brandYellow text-darkText font-bold px-8 py-4 rounded-full hover:bg-darkBg hover:text-white transition-all transform hover:scale-105 uppercase text-sm">
+                Lihat Karya Saya &rarr;
+            </a>
+        </div>
+
+        <div class="w-full lg:w-1/2 mt-16 lg:mt-0 relative flex justify-center fade-in" style="transition-delay: 200ms;">
+            <!-- Gambar Hero -->
+            <div class="w-[80%] h-[500px] img-placeholder rounded-3xl shadow-2xl relative z-10 border-4 border-darkText"></div>
+            
+            <!-- Ornamen Teks Melingkar -->
+            <div class="absolute -bottom-10 left-10 lg:left-0 bg-brandRed text-white w-32 h-32 rounded-full flex items-center justify-center z-20 shadow-lg border-2 border-darkText">
+                <div class="absolute w-full h-full circular-text">
+                    <svg viewBox="0 0 100 100" class="w-full h-full">
+                        <path id="curve" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent"/>
+                        <text class="text-[11px] font-bold uppercase tracking-widest fill-white">
+                            <textPath href="#curve">
+                                STRATEGI • DESAIN • KREATIF • 
+                            </textPath>
+                        </text>
+                    </svg>
+                </div>
+                <span class="text-4xl">*</span>
+            </div>
+            
+            <!-- Ilustrasi Mata -->
+            <div class="absolute top-10 -right-4 text-brandRed z-20">
+                <svg width="100" height="80" viewBox="0 0 100 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 0C20 0 0 40 0 40C0 40 20 80 50 80C80 80 100 40 100 40C100 40 80 0 50 0Z" fill="#F7F3E8" stroke="#E14A2B" stroke-width="4"/>
+                    <circle cx="50" cy="40" r="20" fill="#E14A2B"/>
+                    <circle cx="50" cy="40" r="10" fill="#151515"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG SAYA -->
+    <section id="tentang" class="bg-darkBg text-white py-24">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            
+            <div class="fade-in relative">
+                <!-- Gambar About -->
+                <div class="w-full h-[400px] rounded-xl bg-gray-700 bg-cover bg-center" style="background-image: url('picture/te.jpg');"></div>
+                <div class="absolute -bottom-6 -right-6 text-brandYellow">
+                    <svg width="60" height="60" viewBox="0 0 100 100" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 0L61.2257 38.7743L100 50L61.2257 61.2257L50 100L38.7743 61.2257L0 50L38.7743 38.7743L50 0Z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="fade-in" style="transition-delay: 200ms;">
+                <p class="text-brandRed font-bold uppercase tracking-widest mb-2 text-sm">Tentang Saya</p>
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                    
+                </h2>
+                <p class="text-gray-300 text-lg mb-8 leading-relaxed text-justify">
+                    
+                    Saya adalah Asa Abdullah, mahasiswa aktif Program Studi Informatika di Universitas Islam Negeri Sultan Maulana Hasanuddin Banten. 
+                    Saya juga memiliki pengalaman mengikuti program magang MBKM/Riset di Badan Riset dan Inovasi Nasional (BRIN), KST B.J. Habibie Serpong, 
+                    pada kelompok riset Human Computer Interaction and Visualisation. Dalam kegiatan tersebut, saya terlibat dalam pengembangan aplikasi pembelajaran Al-Qur'an Metode Yusro berbasis mobile
+                
+            </div>
+        </div>
+    </section>
+
+   <!-- PENGALAMAN & DOKUMENTASI BRIN -->
+<section id="pengalaman" class="py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 fade-in">
+            <div>
+                <p class="text-brandRed font-bold uppercase tracking-widest mb-2 text-sm">Pengalaman &amp; Sertifikasi</p>
+                <h2 class="text-4xl md:text-5xl font-black rough-underline">Pengalaman yang pernah<br>saya lakukan</h2>
+            </div>
+            <p class="text-sm md:text-base text-darkText/75 max-w-md leading-relaxed">
+                Dokumentasi kegiatan riset, kolaborasi tim, dan sertifikat resmi selama mengikuti program magang MBKM di Badan Riset dan Inovasi Nasional (BRIN).
+            </p>
+        </div>
+
+        <!-- Ringkasan Pengalaman Utama BRIN -->
+        <div class="fade-in bg-[#EFE9DA] border-2 border-darkText rounded-3xl p-6 md:p-8 mb-10 shadow-[6px_6px_0px_#151515]">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                <div class="max-w-3xl">
+                    <div class="flex flex-wrap items-center gap-2 mb-3">
+                        <span class="inline-block bg-brandRed text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                            MBKM Riset • Semester Genap 2025/2026
+                        </span>
+                        <span class="inline-block bg-darkBg text-brandYellow text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                            KST B.J. Habibie, Serpong
+                        </span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-black tracking-tight text-darkText">
+                        Peneliti Magang — Pusat Riset Sains Data dan Informasi (PRSDI - BRIN)
+                    </h3>
+                    <p class="text-sm md:text-base text-darkText/80 mt-2 leading-relaxed">
+                        Tergabung dalam kelompok riset <span class="font-semibold text-darkText">Human Computer Interaction and Visualisation</span>, berkontribusi dalam pengembangan aplikasi pembelajaran Al-Qur'an Metode Yusro berbasis mobile serta berpartisipasi aktif dalam seri forum ilmiah DESAIN BRIN.
+                    </p>
+                </div>
+
+                <!-- Filter Kategori Galeri -->
+                <div role="group" aria-label="Filter dokumentasi dan sertifikat BRIN" class="flex flex-wrap gap-2 shrink-0">
+                    <button type="button" data-exp-filter="all" aria-pressed="true" class="exp-filter-btn is-active text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-full border-2 border-darkText cursor-pointer transition-all">
+                        Semua (8)
+                    </button>
+                    <button type="button" data-exp-filter="dokumentasi" aria-pressed="false" class="exp-filter-btn text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-full border-2 border-darkText/25 cursor-pointer transition-all">
+                        Dokumentasi (5)
+                    </button>
+                    <button type="button" data-exp-filter="sertifikat" aria-pressed="false" class="exp-filter-btn text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-full border-2 border-darkText/25 cursor-pointer transition-all">
+                        Sertifikat (3)
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid Dokumentasi & Sertifikat BRIN (diisi via script.js) -->
+        <div id="brin-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 fade-in">
+            <noscript>
+                <p class="text-sm text-gray-700 col-span-full">Aktifkan JavaScript untuk melihat galeri dokumentasi kegiatan dan sertifikat magang BRIN.</p>
+            </noscript>
+        </div>
+    </div>
+</section>
+
+    <!-- KEAHLIAN (SKILLS) -->
+    <section id="keahlian" class="py-24 bg-cream border-t-2 border-darkText/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Header Section -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 fade-in">
+                <div>
+                    <p class="text-brandRed font-bold uppercase tracking-widest mb-2 text-sm">Keahlian &amp; Kompetensi</p>
+                    <h2 class="text-4xl md:text-5xl font-black rough-underline">Perangkat Teknis &amp;<br>Bidang Keahlian</h2>
+                </div>
+                <p class="text-sm md:text-base text-darkText/75 max-w-md leading-relaxed">
+                    Kombinasi kemampuan rekayasa perangkat lunak, perancangan antarmuka, dan riset AI yang saya terapkan dalam proyek akademik maupun riset di BRIN.
+                </p>
+            </div>
+
+            <!-- Folder-Style Skills Board -->
+            <div class="fade-in">
+                <!-- Tabs -->
+                <div role="tablist" aria-label="Kategori Keahlian" class="flex flex-nowrap items-end gap-1.5 sm:gap-2 px-3 sm:px-8 overflow-x-auto no-scrollbar">
+                    <button
+                        type="button"
+                        role="tab"
+                        id="tab-app-dev"
+                        aria-selected="true"
+                        aria-controls="skills-panel"
+                        data-skill-tab="app-dev"
+                        class="skill-tab is-active shrink-0 whitespace-nowrap text-[11px] sm:text-sm font-bold uppercase tracking-wider px-3.5 sm:px-6 rounded-t-2xl border-2 border-b-0 border-darkText cursor-pointer">
+                        Aplikasi &amp; Web
+                    </button>
+                    <button
+                        type="button"
+                        role="tab"
+                        id="tab-ui-ux"
+                        aria-selected="false"
+                        aria-controls="skills-panel"
+                        data-skill-tab="ui-ux"
+                        tabindex="-1"
+                        class="skill-tab shrink-0 whitespace-nowrap text-[11px] sm:text-sm font-bold uppercase tracking-wider px-3.5 sm:px-6 rounded-t-xl border-2 border-b-0 border-darkText/20 cursor-pointer">
+                        UI/UX Design
+                    </button>
+                    <button
+                        type="button"
+                        role="tab"
+                        id="tab-ai-research"
+                        aria-selected="false"
+                        aria-controls="skills-panel"
+                        data-skill-tab="ai-research"
+                        tabindex="-1"
+                        class="skill-tab shrink-0 whitespace-nowrap text-[11px] sm:text-sm font-bold uppercase tracking-wider px-3.5 sm:px-6 rounded-t-xl border-2 border-b-0 border-darkText/20 cursor-pointer">
+                        AI &amp; Riset
+                    </button>
+                </div>
+
+                <!-- Folder Content Container -->
+                <div
+                    id="skills-panel"
+                    role="tabpanel"
+                    aria-labelledby="tab-app-dev"
+                    class="bg-darkBg text-white rounded-3xl border-2 border-darkText p-6 sm:p-10 shadow-[8px_8px_0px_#F5B033]">
+                    
+                    <!-- Panel Header -->
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-white/10">
+                        <div>
+                            <h3 id="skills-category-title" class="text-2xl sm:text-3xl font-black tracking-tight text-white">
+                                Pengembangan Aplikasi &amp; Web
+                            </h3>
+                            <p id="skills-category-subtitle" class="text-sm text-gray-400 mt-1">
+                                Membangun aplikasi mobile dan web yang fungsional, responsif, dan terstruktur.
+                            </p>
+                        </div>
+                        <span id="skills-badge" class="self-start sm:self-auto inline-flex items-center gap-2 bg-white/10 border border-white/15 text-brandYellow text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full shrink-0">
+                            <span class="w-2 h-2 rounded-full bg-brandRed"></span>
+                            Skills Breakdown &bull; 4 Fokus
+                        </span>
+                    </div>
+
+                    <!-- Skill Cards Grid (diisi melalui script.js agar mudah dikelola) -->
+                    <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-8">
+                        <noscript>
+                            <p class="text-sm text-gray-300">Aktifkan JavaScript untuk melihat rincian interaktif keahlian di Flutter, Tailwind CSS, JavaScript, Figma, HCI, dan Python.</p>
+                        </noscript>
+                    </div>
+
+                    <!-- Tools & Stack Strip -->
+                    <div class="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center gap-2.5">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gray-400 mr-1">Tools &amp; Stack:</span>
+                        <div id="skills-tools" class="flex flex-wrap gap-2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKS (PROJECTS) -->
+    <section id="works" class="py-24 bg-[#EFE9DA] border-t-2 border-darkText/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Header Section -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 fade-in">
+                <div>
+                    <p class="text-brandRed font-bold uppercase tracking-widest mb-2 text-sm">Proyek Unggulan</p>
+                    <h2 class="text-4xl md:text-5xl font-black rough-underline">Karya<br>Yang pernah dibuat</h2>
+                </div>
+                <p class="text-sm md:text-base text-darkText/75 max-w-md leading-relaxed">
+                    Hasil perancangan antarmuka dan implementasi aplikasi mobile berbasis riset interaksi manusia dan komputer (HCI).
+                </p>
+            </div>
+
+            <!-- Showcase Proyek: Aplikasi Metode Yusro -->
+            <article class="fade-in bg-cream border-2 border-darkText rounded-3xl p-6 md:p-8 shadow-[8px_8px_0px_#151515]">
+                <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6 pb-8 border-b-2 border-darkText/10">
+                    <div class="max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 mb-3">
+                            <span class="bg-brandRed text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                                Mobile App • Riset PRSDI BRIN
+                            </span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-black tracking-tight text-darkText">
+                            Aplikasi Pembelajaran Al-Qur'an — Metode Yusro
+                        </h3>
+                        <p class="text-sm md:text-base text-darkText/80 mt-3 leading-relaxed">
+                            <p></p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row lg:flex-col items-start lg:items-end gap-3 shrink-0">
+                        <div class="flex flex-wrap gap-2 lg:justify-end">
+                            <span class="text-xs font-semibold px-3 py-1.5 rounded-full bg-[#EFE9DA] border border-darkText/20 text-darkText">Mobile UI/UX</span>
+                            <span class="text-xs font-semibold px-3 py-1.5 rounded-full bg-[#EFE9DA] border border-darkText/20 text-darkText">Audio &amp; Rekam Suara</span>
+                            <span class="text-xs font-semibold px-3 py-1.5 rounded-full bg-[#EFE9DA] border border-darkText/20 text-darkText">HCI Research</span>
+                        </div>
+                        <button type="button" id="open-yusro-gallery-btn" class="inline-flex items-center gap-2 bg-darkBg text-brandYellow font-bold px-5 py-2.5 rounded-full hover:bg-brandRed hover:text-white transition-all text-xs uppercase tracking-wider cursor-pointer">
+                            Jelajahi Layar Penuh &rarr;
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Grid 7 Screenshot Aplikasi (diisi via script.js) -->
+                <div class="mt-8">
+                    <p class="text-xs font-bold uppercase tracking-widest text-darkText/60 mb-4">
+                    
+                    </p>
+                    <div id="yusro-screens-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
+                        <noscript>
+                            <p class="text-sm text-gray-700 col-span-full">Aktifkan JavaScript untuk melihat 7 tampilan layar Aplikasi Metode Yusro.</p>
+                        </noscript>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- KONTAK / CTA -->
+    <section id="kontak" class="bg-brandYellow py-24 relative overflow-hidden">
+        <!-- Ornamen -->
+        <div class="absolute right-0 bottom-0 opacity-10">
+            <svg width="400" height="400" viewBox="0 0 100 100" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50"/>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10 flex flex-col lg:flex-row justify-between items-center gap-12">
+            <div class="w-full lg:w-2/3 fade-in">
+                <p class="font-bold uppercase tracking-widest mb-2 text-sm">Mari Bekerja Sama</p>
+                <h2 class="text-6xl md:text-7xl font-black leading-tight mb-6">
+                    Punya proyek<br> Atau Riset Bersama?
+                </h2>
+                <p class="text-lg font-medium max-w-lg mb-8">
+                    Hubungi Saya Secara Langsung
+                </p>
+                <a href="mailto:hello@nikokane.com" class="inline-flex items-center bg-darkBg text-white font-bold px-10 py-4 rounded-full hover:bg-white hover:text-darkBg transition-all transform hover:scale-105 uppercase text-sm">
+                    Mulai Proyek &rarr;
+                </a>
+            </div>
+            
+            <div class="w-full lg:w-1/3 flex justify-center fade-in" style="transition-delay: 200ms;">
+                <!-- Ilustrasi Tangan -->
+                <div class="text-darkBg">
+                    <svg width="150" height="150" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0"/>
+                        <path d="M14 10V4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v2"/>
+                        <path d="M10 10.5V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v8"/>
+                        <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-darkBg text-white pt-16 pb-8 border-t-4 border-brandRed">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+            <!-- Brand -->
+            <div>
+                <h3 class="text-2xl font-black tracking-tighter uppercase mb-4 flex items-center gap-1">
+                    Asa Abdullah <span class="text-brandRed text-3xl leading-none">*</span>
+                </h3>
+                <p class="text-gray-400 text-sm mb-6 max-w-xs">
+                       
+                </p>
+                <div class="flex space-x-4">
+                     <!-- Instagram -->
+    <a href="https://www.instagram.com/asa_abdullah22" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-brandYellow transition-colors">Ig</a>
+                     <!-- Facebook -->
+    <a href="https://www.facebook.com/asa.abdullah.3" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-brandYellow transition-colors">Fb</a>
+                    <a href="#" class="text-gray-400 hover:text-brandYellow transition-colors"></a>
+                </div>
+            </div>
+
+            <!-- Navigasi -->
+            <div>
+                <h4 class="font-bold uppercase tracking-wider mb-4 text-sm">Navigasi</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#beranda" class="hover:text-brandYellow transition-colors">Beranda</a></li>
+                    <li><a href="#tentang" class="hover:text-brandYellow transition-colors">Tentang Saya</a></li>
+                    <li><a href="#pengalaman" class="hover:text-brandYellow transition-colors">Pengalaman</a></li>
+                    <li><a href="#keahlian" class="hover:text-brandYellow transition-colors">Keahlian</a></li>
+                    <li><a href="#works" class="hover:text-brandYellow transition-colors">Works</a></li>
+                    <li><a href="#kontak" class="hover:text-brandYellow transition-colors">Kontak</a></li>
+                </ul>
+            </div>
+
+            <!-- Kontak -->
+            <div>
+                <h4 class="font-bold uppercase tracking-wider mb-4 text-sm">Kontak</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="E-mailto:asaabdulla.22@gmail.com" class="hover:text-brandYellow transition-colors">asaabdulla.22@gmail.com</a></li>
+                    <li></li>
+                    <li>Tersedia untuk proyek global</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bottom Footer -->
+        <div class="max-w-7xl mx-auto px-6 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+            <p>&copy; 2026 Asa Abdullah. Hak cipta dilindungi.</p>
+            <div class="flex space-x-4 mt-4 md:mt-0">
+                <a href="#" class="hover:text-white">Kebijakan Privasi</a>
+                <a href="#" class="hover:text-white">Syarat & Ketentuan</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link ke File JavaScript Eksternal -->
+         <!-- LIGHTBOX MODAL (Gambar Ngambang) -->
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-black/90 hidden items-center justify-center p-4 backdrop-blur-sm transition-all duration-300">
+        
+        <!-- Tombol Close (X) -->
+        <button onclick="closeLightbox()" aria-label="Tutup pratinjau" class="absolute top-5 right-6 text-white hover:text-brandRed transition-colors text-5xl font-light focus:outline-none z-50 cursor-pointer">
+            &times;
+        </button>
+
+        <!-- Tombol Navigasi Prev / Next -->
+        <button id="lightbox-prev" type="button" aria-label="Gambar sebelumnya" class="hidden absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-darkBg/80 border border-white/20 text-white hover:bg-brandYellow hover:text-darkText transition-colors items-center justify-center text-xl font-bold z-50 cursor-pointer">
+            &larr;
+        </button>
+        <button id="lightbox-next" type="button" aria-label="Gambar berikutnya" class="hidden absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-darkBg/80 border border-white/20 text-white hover:bg-brandYellow hover:text-darkText transition-colors items-center justify-center text-xl font-bold z-50 cursor-pointer">
+            &rarr;
+        </button>
+        
+        <!-- Container Gambar -->
+        <div class="relative max-w-5xl max-h-[90vh] flex flex-col items-center justify-center gap-3 px-10">
+            <img id="lightbox-img" src="" alt="Full Image" class="max-w-full max-h-[80vh] object-contain rounded-lg shadow-2xl">
+            <div class="flex flex-wrap items-center justify-center gap-2">
+                <p id="lightbox-caption" class="hidden text-center text-xs sm:text-sm text-cream bg-darkBg/85 border border-white/15 px-4 py-2 rounded-full max-w-2xl"></p>
+                <a id="lightbox-pdf" href="#" target="_blank" rel="noopener noreferrer" class="hidden items-center gap-1 text-xs font-bold bg-brandYellow text-darkText px-4 py-2 rounded-full hover:bg-brandRed hover:text-white transition-colors">
+                    Buka PDF Asli &#8599;
+                </a>
+            </div>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
