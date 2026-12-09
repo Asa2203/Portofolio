@@ -151,8 +151,8 @@ const SKILLS_DATA = {
             },
             {
                 name: 'HTML5, CSS3 & Tailwind CSS',
-                level: 92,
-                tier: 'Mahir',
+                level: 85,
+                tier: 'Lanjutan',
                 description: 'Penyusunan struktur semantik, layout Grid/Flexbox modern, tampilan responsif lintas perangkat, dan styling komponen berbasis utility-first.'
             },
             {
@@ -160,80 +160,19 @@ const SKILLS_DATA = {
                 level: 85,
                 tier: 'Lanjutan',
                 description: 'Manipulasi DOM, manajemen event, animasi scroll berbasis Intersection Observer, dan logika antarmuka interaktif yang ringan.'
-            },
-            {
-                name: 'Git, REST API & Integrasi Backend',
-                level: 80,
-                tier: 'Produktif',
-                description: 'Pengelolaan versi kode kolaboratif menggunakan Git/GitHub, konsumsi data JSON/REST API, serta pengujian alur autentikasi aplikasi.'
-            }
-        ],
-        tools: ['Flutter', 'Dart', 'HTML5', 'Tailwind CSS', 'JavaScript ES6+', 'Git & GitHub', 'VS Code']
-    },
-    'ui-ux': {
-        title: 'UI/UX Design & Prototyping',
-        subtitle: 'Merancang pengalaman pengguna yang jelas, konsisten, dan berpusat pada kebutuhan pengguna.',
-        badge: 'Skills Breakdown • 4 Fokus',
-        items: [
+            }, 
             {
                 name: 'Figma & Interactive Prototyping',
-                level: 90,
-                tier: 'Mahir',
-                description: 'Pembuatan wireframe, user flow, komponen reusable, hingga prototipe interaktif untuk validasi alur aplikasi mobile maupun web.'
-            },
-            {
-                name: 'Human-Computer Interaction (HCI)',
-                level: 86,
-                tier: 'Riset Terapan',
-                description: 'Evaluasi usability, keterbacaan antarmuka pembelajaran, dan perancangan interaksi intuitif berbasis pengalaman riset di PRSDI BRIN.'
-            },
-            {
-                name: 'Visual Hierarchy & Design System',
                 level: 85,
                 tier: 'Lanjutan',
-                description: 'Pengaturan tipografi, kontras warna, tata letak editorial, serta konsistensi elemen visual agar identitas produk tetap solid.'
-            },
-            {
-                name: 'User Research & Usability Testing',
-                level: 82,
-                tier: 'Produktif',
-                description: 'Penyusunan skenario uji coba pengguna, pengumpulan umpan balik iteratif, dan penyempurnaan alur fitur berdasarkan data lapangan.'
+                description: 'Pembuatan wireframe, user flow, komponen reusable, hingga prototipe interaktif untuk validasi alur aplikasi mobile maupun web.'
             }
+         
         ],
-        tools: ['Figma', 'Wireframing', 'Design System', 'Prototyping', 'Usability Testing', 'Prinsip HCI']
+        tools: ['Flutter', 'Dart', 'HTML5', 'Tailwind CSS', 'JavaScript ES6+', 'Figma']
     },
-    'ai-research': {
-        title: 'Artificial Intelligence & Riset Data',
-        subtitle: 'Eksplorasi kecerdasan buatan, visualisasi informasi, dan metodologi riset informatika.',
-        badge: 'Skills Breakdown • 4 Fokus',
-        items: [
-            {
-                name: 'Python untuk Data & AI',
-                level: 84,
-                tier: 'Lanjutan',
-                description: 'Pengolahan data terstruktur, penulisan skrip eksperimen, serta eksplorasi model machine learning untuk proyek akademik dan riset.'
-            },
-            {
-                name: 'Dasar Machine Learning & NLP',
-                level: 78,
-                tier: 'Eksplorasi Aktif',
-                description: 'Pemahaman konsep klasifikasi, evaluasi metrik model, serta penerapan AI untuk membantu pemrosesan dan personalisasi informasi.'
-            },
-            {
-                name: 'Visualisasi Data & Informasi',
-                level: 83,
-                tier: 'Produktif',
-                description: 'Penyajian informasi kompleks menjadi tampilan visual yang ringkas dan mudah dipahami, selaras dengan bidang riset Visualisation.'
-            },
-            {
-                name: 'Riset Ilmiah & Dokumentasi Teknis',
-                level: 86,
-                tier: 'Riset Terapan',
-                description: 'Perumusan masalah, studi literatur teknologi informasi, serta penyusunan dokumentasi pengembangan dalam program riset MBKM BRIN.'
-            }
-        ],
-        tools: ['Python', 'Jupyter Notebook', 'Machine Learning', 'Data Visualization', 'Riset HCI', 'Dokumentasi Teknis']
-    }
+  
+    
 };
 
 document.addEventListener('DOMContentLoaded', () => {
